@@ -1,0 +1,26 @@
+[package]
+name = "ldlt-fiveseven"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks"
+repository = "https://github.com/jpeckenpaugh/ldlt-fiveseven"
+documentation = "https://docs.rs/ldlt-fiveseven"
+readme = "README.md"
+keywords = ["font", "bitmap-font", "no_std", "text", "raster"]
+categories = ["no-std", "graphics", "text-processing"]
+include = [
+    "src/**/*.rs",
+    "tests/**/*.rs",
+    "docs/**/*.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+]
+
+[lib]
+name = "ldlt_fiveseven"
+path = "src/lib.rs"
+
+[dependencies]
