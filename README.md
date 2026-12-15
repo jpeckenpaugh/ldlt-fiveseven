@@ -7,6 +7,7 @@ It owns the glyph data and masks, not the display surface:
 
 - Unicode → glyph lookup
 - 5×7 packed glyph tables
+- full printable ASCII, Windows-1252, and CP437 coverage (592 glyphs)
 - per-glyph metrics (`dy`, left bearing, ink width)
 - monospace and proportional text widths
 - native and smooth render modes
