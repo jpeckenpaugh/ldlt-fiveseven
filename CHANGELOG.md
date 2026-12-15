@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 — 2026-12-14
 
 - Added 60 glyphs for full printable ASCII, Windows-1252, and CP437 coverage
   (including the CP437 control-range graphics and mixed single/double box
